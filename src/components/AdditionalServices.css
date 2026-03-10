@@ -1,0 +1,79 @@
+.bg-dark {
+  background-color: var(--secondary); /* or plain black if they wanted pure black */
+  background-color: #000000;
+  color: var(--white);
+}
+
+.text-primary {
+  color: var(--primary) !important;
+}
+
+.additional-services .section-title {
+  margin-bottom: 4rem;
+}
+
+.additional-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 2rem;
+  justify-items: center;
+}
+
+.additional-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 160px;
+}
+
+.icon-circle {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+  border: 4px solid #333;
+  color: var(--text-dark);
+}
+
+.icon-included {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+.icon-extra {
+  background-color: #E2E8F0;
+  border-color: #CBD5E1;
+}
+
+.service-name {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: var(--primary);
+}
+
+.service-price {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--white);
+}
+
+.badge-included {
+  background-color: var(--primary);
+  color: var(--secondary);
+  font-size: 0.85rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  margin-top: 0.25rem;
+}
+
+.service-subtitle {
+  font-size: 0.85rem;
+  color: #94A3B8;
+  margin-top: 0.5rem;
+  line-height: 1.3;
+}
