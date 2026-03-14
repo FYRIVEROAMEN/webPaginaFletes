@@ -5,10 +5,10 @@ import './AdditionalServices.css';
 const additionalServicesData = [
   { icon: <Wrench size={32} />, title: 'Herramientas', price: 'INCLUIDO', isIncluded: true },
   { icon: <Luggage size={32} />, title: 'Carros y Mantas', price: 'INCLUIDO', isIncluded: true },
-  { icon: <User size={32} />, title: 'Ayudante', price: '$9.100', subtitle: 'Por hora' },
-  { icon: <Grid size={32} />, title: 'Canasto', price: '$6.600', subtitle: '(60cm x 60cm)' },
-  { icon: <ArrowUp size={32} />, title: 'Por escalera', price: '$13.300', subtitle: 'Por ayudante, se cobra por única vez.' },
-  { icon: <BoxSelect size={32} />, title: 'En altura', price: '$24.400', subtitle: 'Por piso, cada mueble' },
+  { icon: <User size={32} />, title: 'Ayudante', price: '$30.000', subtitle: '(Opcional)' },
+  //{ icon: <Grid size={32} />, title: 'ROBERTO', price: '$6.600', subtitle: '(60cm x 60cm)' },
+  { icon: <ArrowUp size={32} />, title: 'Por escalera', price: 'Consultar Valores', subtitle: '' },
+ // { icon: <BoxSelect size={32} />, title: 'En altura', price: '$24.400', subtitle: 'Por piso, cada mueble' },
   { icon: <Package size={32} />, title: 'Embalaje', price: 'Consultar', subtitle: '' },
 ];
 

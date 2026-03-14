@@ -4,7 +4,7 @@ import './FloatingWhatsApp.css';
 const FloatingWhatsApp = () => {
   return (
     <a
-      href="https://wa.me/5491112345678?text=Hola,%20quisiera%20consultar%20por%20un%20servicio"
+      href="https://wa.me/541163550914?text=Hola,%20quisiera%20consultar%20por%20un%20servicio"
       className="floating-whatsapp"
       target="_blank"
       rel="noopener noreferrer"

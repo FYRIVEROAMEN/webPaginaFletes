@@ -8,7 +8,7 @@ const vehiclesData = [
     type: 'Furgón',
     price: '$35.000',
     minHours: 'Mínimo 2 horas',
-    features: ['1 Acompañante', 'Carga chica', 'CABA y Pcia']
+    features: ['', 'Carga chica', 'CABA y Pcia']
   },
   {
     type: 'Pickup',
